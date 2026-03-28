@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | To'yxonalar</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="venues">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Venue directory</span>
+            <h1 class="section-title">Premium to'yxonalar</h1>
+            <p class="section-note">Narx, sig'im va hudud bo'yicha saralab eng mos variantni toping.</p>
+          </div>
+        </div>
+        <section class="search-panel">
+          <form class="filter-bar" id="filter-form">
+            <label class="field">
+              <span>Qidiruv</span>
+              <input class="input" type="text" name="q" placeholder="Nom yoki hudud">
+            </label>
+            <label class="field">
+              <span>Shahar</span>
+              <input class="input" type="text" name="city" placeholder="Toshkent">
+            </label>
+            <label class="field">
+              <span>Tuman</span>
+              <input class="input" type="text" name="district" placeholder="Yunusobod">
+            </label>
+            <label class="field">
+              <span>Minimal sig'im</span>
+              <input class="input" type="number" name="capacity" placeholder="200">
+            </label>
+            <label class="field">
+              <span>Maks narx / odam</span>
+              <input class="input" type="number" name="maxPrice" placeholder="250000">
+            </label>
+            <label class="field">
+              <span>Saralash</span>
+              <select class="select" name="sort">
+                <option value="featured">Featured</option>
+                <option value="priceAsc">Arzonidan</option>
+                <option value="priceDesc">Qimmatidan</option>
+                <option value="capacityDesc">Sig'imi katta</option>
+              </select>
+            </label>
+            <div class="filter-actions">
+              <button class="button" type="submit">Filtrlash</button>
+            </div>
+          </form>
+        </section>
+        <div class="result-head">
+          <strong id="results-meta">Natijalar yuklanmoqda...</strong>
+          <a class="button-ghost" href="/search.html">Kombinatsiyalangan qidiruv</a>
+        </div>
+        <section class="listing-grid" id="results-grid"></section>
+      </main>
+      <footer id="site-footer"></footer>
+      <div class="compare-bar" id="compare-bar" hidden></div>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

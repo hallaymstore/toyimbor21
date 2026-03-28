@@ -1,0 +1,33 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#06211F"/>
+  <circle cx="910" cy="120" r="220" fill="#14B8A6" fill-opacity="0.18"/>
+  <circle cx="188" cy="202" r="148" fill="#67E8F9" fill-opacity="0.16"/>
+  <path d="M0 551C124.219 509.828 252.986 482.146 384 482.146C633.22 482.146 840.291 593.422 1200 486V800H0V551Z" fill="url(#paint0_linear_9_2)"/>
+  <rect x="168" y="244" width="862" height="358" rx="42" fill="url(#paint1_linear_9_2)" fill-opacity="0.96"/>
+  <rect x="230" y="310" width="186" height="224" rx="22" fill="#E7FFFB" fill-opacity="0.22"/>
+  <rect x="472" y="310" width="260" height="224" rx="22" fill="#E7FFFB" fill-opacity="0.16"/>
+  <rect x="784" y="310" width="152" height="224" rx="22" fill="#E7FFFB" fill-opacity="0.22"/>
+  <path d="M172 244L599 112L1030 244H172Z" fill="url(#paint2_linear_9_2)"/>
+  <path d="M600 151L830 244H370L600 151Z" fill="#BFFFF8" fill-opacity="0.45"/>
+  <rect x="0" y="634" width="1200" height="166" fill="url(#paint3_linear_9_2)"/>
+  <text x="90" y="708" fill="#F5FFFD" font-size="56" font-family="Georgia, serif">Laguna Palace</text>
+  <text x="92" y="756" fill="#C4FDF7" font-size="26" font-family="Arial, sans-serif">Premium to'yxona atmosfera va grand sahna</text>
+  <defs>
+    <linearGradient id="paint0_linear_9_2" x1="600" y1="482.146" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#031917"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_9_2" x1="599" y1="244" x2="599" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C3C39"/>
+      <stop offset="1" stop-color="#12524D"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear_9_2" x1="601" y1="112" x2="601" y2="244" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FFFF3"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear_9_2" x1="600" y1="634" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#041110" stop-opacity="0"/>
+      <stop offset="1" stop-color="#041110"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Admin Dashboard</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="admin-dashboard">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="dashboard-shell">
+        <section class="dash-panel dash-panel--dark">
+          <div class="dash-head">
+            <div>
+              <span class="eyebrow">Platform overview</span>
+              <h1 class="dash-title">ToyimBor platformasi statistikasi</h1>
+              <p class="dash-copy">Listinglar, bookinglar va foydalanuvchilarni premium nazorat panelda ko'ring.</p>
+            </div>
+            <a class="button-light" href="/admin.html">To'liq boshqaruv</a>
+          </div>
+          <div class="summary-grid" id="admin-kpis"></div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Booking trend</h2>
+              </div>
+            </div>
+            <div class="chart" id="admin-chart"></div>
+          </article>
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Yangi foydalanuvchilar</h2>
+              </div>
+            </div>
+            <div class="stack" id="admin-users-mini"></div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">So'nggi bronlar</h2>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="table table-compact">
+                <thead>
+                  <tr>
+                    <th>Mijoz</th>
+                    <th>Sana</th>
+                    <th>Sig'im</th>
+                    <th>Status</th>
+                    <th>Summa</th>
+                    <th>Amallar</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-recent-bookings"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Catalog snapshot</h2>
+              </div>
+            </div>
+            <div class="stack" id="admin-catalog-mini"></div>
+          </article>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+    </div>
+    <script src="/assets/app.js" defer></script>
+    <script src="/assets/dashboard.js" defer></script>
+  </body>
+</html>

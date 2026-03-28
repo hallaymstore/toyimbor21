@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | So'rovlarim</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="profile">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="profile-shell">
+        <section class="panel">
+          <span class="eyebrow">Booking tracker</span>
+          <h1 class="section-title">Telefon orqali so'rovlaringizni tekshiring</h1>
+          <p class="section-copy">Ro'yxatdan o'tish shart emas. So'rov yuborgan raqamingizni yozing va statuslarni ko'ring.</p>
+          <form class="stack" id="booking-lookup-form">
+            <label class="field">
+              <span>Telefon raqam</span>
+              <input class="input" type="tel" name="phone" placeholder="+998 90 123 45 67" required>
+            </label>
+            <button class="button" type="submit">So'rovlarni ko'rish</button>
+          </form>
+        </section>
+        <section class="stack" id="booking-lookup-results"></section>
+      </main>
+      <footer id="site-footer"></footer>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

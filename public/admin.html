@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Admin Control Center</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="admin-control">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="dashboard-shell">
+        <section class="dash-panel dash-panel--dark">
+          <div class="dash-head">
+            <div>
+              <span class="eyebrow">CMS & control</span>
+              <h1 class="dash-title">To'liq website boshqaruvi</h1>
+              <p class="dash-copy">Brend sozlamalari, user yaratish, listing moderatsiya va bronlar nazorati.</p>
+            </div>
+            <a class="button-light" href="/admin-dashboard.html">Dashboard overview</a>
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Sayt identikasi</h2>
+              </div>
+            </div>
+            <form class="stack" id="admin-settings-form" enctype="multipart/form-data">
+              <div class="form-grid">
+                <label class="field"><span>Sayt nomi</span><input class="input" type="text" name="siteName"></label>
+                <label class="field"><span>Tagline</span><input class="input" type="text" name="tagline"></label>
+                <label class="field"><span>Hero title</span><input class="input" type="text" name="heroTitle"></label>
+                <label class="field"><span>Teal rang</span><input class="input" type="text" name="primaryColor"></label>
+                <label class="field"><span>Support email</span><input class="input" type="email" name="supportEmail"></label>
+                <label class="field"><span>Telefon</span><input class="input" type="text" name="contactPhone"></label>
+                <label class="field"><span>Instagram</span><input class="input" type="text" name="instagram"></label>
+                <label class="field"><span>Telegram</span><input class="input" type="text" name="telegram"></label>
+                <label class="field"><span>Logo</span><input class="input" type="file" name="logo" accept="image/*"></label>
+                <label class="field"><span>Hero video</span><input class="input" type="file" name="heroVideo" accept="video/*"></label>
+              </div>
+              <label class="field"><span>Hero subtitle</span><textarea class="textarea" name="heroSubtitle"></textarea></label>
+              <label class="field"><span>Sayt tavsifi</span><textarea class="textarea" name="description"></textarea></label>
+              <label class="field"><span>Manzil</span><textarea class="textarea" name="address"></textarea></label>
+              <button class="button" type="submit">Sozlamalarni saqlash</button>
+            </form>
+          </article>
+
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Yangi hisob yaratish</h2>
+                <p class="dash-copy">To'yxona, fotograf yoki admin loginini shu yerdan yarating.</p>
+              </div>
+            </div>
+            <form class="stack" id="admin-create-user-form">
+              <div class="form-grid">
+                <label class="field"><span>To'liq ism</span><input class="input" type="text" name="name" required></label>
+                <label class="field"><span>Email</span><input class="input" type="email" name="email" required></label>
+                <label class="field"><span>Telefon</span><input class="input" type="text" name="phone"></label>
+                <label class="field">
+                  <span>Rol</span>
+                  <select class="select" name="role">
+                    <option value="venue">To'yxona</option>
+                    <option value="photographer">Fotograf</option>
+                    <option value="admin">Admin</option>
+                  </select>
+                </label>
+                <label class="field"><span>Profil nomi</span><input class="input" type="text" name="profileName"></label>
+                <label class="field"><span>Parol</span><input class="input" type="text" name="password" placeholder="Bo'sh qoldirilsa avtomatik"></label>
+              </div>
+              <button class="button-light" type="submit">Hisob yaratish</button>
+            </form>
+            <div id="generated-credentials"></div>
+          </article>
+        </section>
+
+        <section class="dash-panel">
+          <div class="dash-head">
+            <div>
+              <h2 class="dash-title">Foydalanuvchilar</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table table-compact">
+              <thead>
+                <tr>
+                  <th>Foydalanuvchi</th>
+                  <th>Rol</th>
+                  <th>Telefon</th>
+                  <th>Status</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dash-panel">
+          <div class="dash-head">
+            <div>
+              <h2 class="dash-title">Listing moderatsiya</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table table-compact">
+              <thead>
+                <tr>
+                  <th>Nomi</th>
+                  <th>Turi</th>
+                  <th>Publish</th>
+                  <th>Featured</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="admin-listings-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="dash-panel">
+          <div class="dash-head">
+            <div>
+              <h2 class="dash-title">Bronlar kuzatuvi</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table table-compact">
+              <thead>
+                <tr>
+                  <th>Mijoz</th>
+                  <th>Sana</th>
+                  <th>Sig'im</th>
+                  <th>Status</th>
+                  <th>Summa</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="admin-bookings-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+    </div>
+    <script src="/assets/app.js" defer></script>
+    <script src="/assets/dashboard.js" defer></script>
+  </body>
+</html>

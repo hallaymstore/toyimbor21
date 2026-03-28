@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Premium to'yxona va fotograf booking</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="landing">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main>
+        <section class="hero">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <span class="eyebrow">Rasmiy va qulay xizmatlar uslubi</span>
+              <h1 class="hero-title" id="hero-title">To'y xizmatlarini sodda, ishonchli va zamonaviy boshqaring</h1>
+              <p class="hero-subtitle" id="hero-subtitle">ToyimBor katta yoshdagi foydalanuvchilar uchun ham qulay: oq fon, yirik bloklar, aniq tugmalar va rasmiy uslubdagi premium interfeys bilan yaratilgan.</p>
+              <div class="hero-actions">
+                <a class="button" href="/toyxonalar.html">To'yxonalarni ko'rish</a>
+                <a class="button-light" href="/login.html">Kabinetga kirish</a>
+                <a class="button-ghost" href="/profile.html">So'rovni tekshirish</a>
+              </div>
+              <form class="hero-search" id="hero-search-form">
+                <div class="form-grid">
+                  <label class="field">
+                    <span>Qidiruv</span>
+                    <input class="input" type="text" name="q" placeholder="Masalan, Yunusobod yoki cinematic">
+                  </label>
+                  <label class="field">
+                    <span>Shahar</span>
+                    <input class="input" type="text" name="city" placeholder="Toshkent">
+                  </label>
+                </div>
+                <button class="button" type="submit">Premium qidiruv</button>
+              </form>
+              <div class="hero-metrics" id="landing-metrics"></div>
+            </div>
+            <div class="hero-visual hero-orbs">
+              <div class="hero-backdrop"></div>
+              <video class="hero-video hidden" id="hero-video" autoplay muted loop playsinline></video>
+              <img class="hero-floating" src="/assets/placeholders/hero-ribbon.svg" alt="ToyimBor hero visual">
+              <div class="hero-floating-card">
+                <div class="list-title">Rasmiy xizmatlar paneli</div>
+                <div class="list-subtitle">Kirish, booking statusi, obuna va reyting tizimi yagona interfeysda.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="feature-grid">
+            <article class="story-card">
+              <span class="eyebrow">Kirish</span>
+              <h3 class="card-title">Admin va vendor kabineti</h3>
+              <p class="card-copy">To'yxona va fotograflar admin bergan login-parol bilan tizimga kiradi va ma'lumotlarini boshqaradi.</p>
+              <a class="button-light" href="/login.html">Tizimga kirish</a>
+            </article>
+            <article class="story-card">
+              <span class="eyebrow">Profile</span>
+              <h3 class="card-title">So'rov holatini kuzating</h3>
+              <p class="card-copy">Telefon raqam orqali foydalanuvchi ro'yxatdan o'tmasdan booking holatini ko'radi.</p>
+              <a class="button-light" href="/profile.html">Profile sahifasi</a>
+            </article>
+            <article class="story-card">
+              <span class="eyebrow">Obuna</span>
+              <h3 class="card-title">Yangiliklar va tavsiyalar</h3>
+              <p class="card-copy">Yangi to'yxonalar, chegirmalar va featured fotograflar haqida tez xabar oling.</p>
+              <form class="stack" data-subscribe-form>
+                <input class="input" type="text" name="name" placeholder="Ismingiz">
+                <input class="input" type="email" name="email" placeholder="Email">
+                <input class="input" type="tel" name="phone" placeholder="Telefon">
+                <input type="hidden" name="source" value="landing">
+                <button class="button" type="submit">Obuna bo'lish</button>
+              </form>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" id="hero-site-name">ToyimBor</span>
+              <h2 class="section-title">Tanlangan to'yxonalar</h2>
+            </div>
+            <a class="button-ghost" href="/toyxonalar.html">Hammasini ko'rish</a>
+          </div>
+          <div class="listing-grid" id="featured-venues"></div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Creative partners</span>
+              <h2 class="section-title">Premium fotograflar</h2>
+            </div>
+            <a class="button-ghost" href="/fotograflar.html">Portfolio ochish</a>
+          </div>
+          <div class="listing-grid" id="featured-photographers"></div>
+        </section>
+
+        <section class="section">
+          <div class="feature-grid">
+            <article class="story-card">
+              <span class="eyebrow">Sharh va reyting</span>
+              <h3 class="card-title">1-5 yulduzli baholash</h3>
+              <p class="card-copy">Foydalanuvchilar to'yxona sahifasida yulduz qo'yib, matnli sharh yozishi mumkin.</p>
+            </article>
+            <article class="story-card">
+              <span class="eyebrow">Owner tools</span>
+              <h3 class="card-title">Offline band qilish va 3 mahal calendar</h3>
+              <p class="card-copy">To'yxona yoki fotograf egasi bir kunda ertalab, kunduzgi va kechki slotlarni alohida boshqaradi.</p>
+            </article>
+            <article class="story-card">
+              <span class="eyebrow">CMS</span>
+              <h3 class="card-title">Admin brendni ham to'liq boshqaradi</h3>
+              <p class="card-copy">Logo, hero video, sayt nomi, foydalanuvchilar, featured listinglar va publish holatlari admin paneldan nazorat qilinadi.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+      <div class="compare-bar" id="compare-bar" hidden></div>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

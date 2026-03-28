@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#071A18"/>
+  <path d="M0 98C150 150 215 224 346 224C496 224 575 94 744 94C894 94 949 185 1200 155V0H0V98Z" fill="#114D48"/>
+  <circle cx="931" cy="204" r="117" fill="#99F6E4" fill-opacity="0.2"/>
+  <circle cx="258" cy="156" r="82" fill="#5EEAD4" fill-opacity="0.18"/>
+  <rect x="119" y="256" width="962" height="310" rx="40" fill="url(#paint0_linear_10_2)"/>
+  <rect x="165" y="294" width="872" height="230" rx="34" stroke="#D6FFFB" stroke-opacity="0.26" stroke-width="2"/>
+  <rect x="212" y="328" width="202" height="166" rx="20" fill="#E8FFFC" fill-opacity="0.12"/>
+  <rect x="498" y="328" width="202" height="166" rx="20" fill="#E8FFFC" fill-opacity="0.16"/>
+  <rect x="784" y="328" width="202" height="166" rx="20" fill="#E8FFFC" fill-opacity="0.12"/>
+  <path d="M0 588C158 532 330 506 522 537C722 568 936 668 1200 584V800H0V588Z" fill="url(#paint1_linear_10_2)"/>
+  <text x="90" y="684" fill="#F7FFFE" font-size="54" font-family="Georgia, serif">Atlas Marquee</text>
+  <text x="92" y="730" fill="#C7FCF3" font-size="24" font-family="Arial, sans-serif">Shinam premium uslub va editorial interyer</text>
+  <defs>
+    <linearGradient id="paint0_linear_10_2" x1="600" y1="256" x2="600" y2="566" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A3A37"/>
+      <stop offset="1" stop-color="#10312E"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_10_2" x1="600" y1="515" x2="600" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#051514"/>
+    </linearGradient>
+  </defs>
+</svg>

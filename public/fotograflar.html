@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Fotograflar</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="photographers">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Creative directory</span>
+            <h1 class="section-title">Premium fotograflar</h1>
+            <p class="section-note">Cinematic, editorial yoki reportaj uslubida ishlaydigan ijodkorlarni qidiring.</p>
+          </div>
+        </div>
+        <section class="search-panel">
+          <form class="filter-bar" id="filter-form">
+            <label class="field">
+              <span>Qidiruv</span>
+              <input class="input" type="text" name="q" placeholder="Nom yoki uslub">
+            </label>
+            <label class="field">
+              <span>Shahar</span>
+              <input class="input" type="text" name="city" placeholder="Toshkent">
+            </label>
+            <label class="field">
+              <span>Yo'nalish</span>
+              <input class="input" type="text" name="specialty" placeholder="Cinematic Wedding">
+            </label>
+            <label class="field">
+              <span>Maks paket narxi</span>
+              <input class="input" type="number" name="maxPrice" placeholder="7000000">
+            </label>
+            <label class="field">
+              <span>Saralash</span>
+              <select class="select" name="sort">
+                <option value="featured">Featured</option>
+                <option value="priceAsc">Arzonidan</option>
+                <option value="priceDesc">Qimmatidan</option>
+              </select>
+            </label>
+            <div class="filter-actions">
+              <button class="button" type="submit">Filtrlash</button>
+            </div>
+          </form>
+        </section>
+        <div class="result-head">
+          <strong id="results-meta">Natijalar yuklanmoqda...</strong>
+          <a class="button-ghost" href="/search.html">Kombinatsiyalangan qidiruv</a>
+        </div>
+        <section class="listing-grid" id="results-grid"></section>
+      </main>
+      <footer id="site-footer"></footer>
+      <div class="compare-bar" id="compare-bar" hidden></div>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

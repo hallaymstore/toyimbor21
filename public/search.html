@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Global Search</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="search">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="section">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Global search</span>
+            <h1 class="section-title">To'yxona va fotografni birga qidiring</h1>
+            <p class="section-note">Tez shortlist uchun ikki katalogni bitta ekranda ko'ring.</p>
+          </div>
+        </div>
+        <section class="search-panel">
+          <form class="filter-bar" id="search-form">
+            <label class="field">
+              <span>Kalit so'z</span>
+              <input class="input" type="text" name="q" placeholder="Masalan, editorial yoki Yunusobod">
+            </label>
+            <label class="field">
+              <span>Shahar</span>
+              <input class="input" type="text" name="city" placeholder="Toshkent">
+            </label>
+            <div class="filter-actions">
+              <button class="button" type="submit">Qidirish</button>
+            </div>
+          </form>
+        </section>
+        <section class="section">
+          <div class="section-head">
+            <h2 class="section-title">Mos to'yxonalar</h2>
+          </div>
+          <div class="results-grid" id="search-venues"></div>
+        </section>
+        <section class="section">
+          <div class="section-head">
+            <h2 class="section-title">Mos fotograflar</h2>
+          </div>
+          <div class="results-grid" id="search-photographers"></div>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+      <div class="compare-bar" id="compare-bar" hidden></div>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

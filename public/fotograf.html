@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | Fotograf tafsilotlari</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="photographer-detail">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="detail-shell" id="detail-content">
+        <section class="detail-hero">
+          <div class="detail-grid">
+            <div class="detail-panel">
+              <span class="eyebrow">Creative detail</span>
+              <h1 class="detail-title" id="detail-title">Yuklanmoqda...</h1>
+              <p class="detail-copy" id="detail-summary"></p>
+              <div class="value-pill" id="detail-rating">⭐ 0.0 · 0 ta sharh</div>
+              <div class="badge-row" id="detail-facts"></div>
+              <div class="badge-row" id="detail-tags"></div>
+              <div class="split">
+                <div>
+                  <div class="list-subtitle" id="detail-location"></div>
+                  <div class="card-price" id="detail-price"></div>
+                </div>
+                <a class="button-light" href="/profile.html">So'rovlarni kuzatish</a>
+              </div>
+            </div>
+            <div class="detail-gallery">
+              <div class="media-frame" id="detail-primary-image"></div>
+              <div class="gallery-strip" id="detail-gallery"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="booking-layout">
+          <article class="detail-panel">
+            <div class="calendar-head">
+              <strong id="availability-month">Bandlik kalendari</strong>
+              <div class="inline-actions">
+                <button class="button-ghost" type="button" id="availability-prev">Oldingi</button>
+                <button class="button-ghost" type="button" id="availability-next">Keyingi</button>
+              </div>
+            </div>
+            <div class="notice">
+              Bo'sh kunni bosing, tizim sizni keyingi bosqichga o'zi olib boradi.
+            </div>
+            <div id="availability-calendar"></div>
+          </article>
+          <article class="detail-panel">
+            <div class="stack">
+              <div class="booking-steps">
+                <div class="step-pill is-active" id="booking-step-date">1. Kun tanlang</div>
+                <div class="step-pill" id="booking-step-slot">2. Vaqt tanlang</div>
+                <div class="step-pill" id="booking-step-form">3. So'rov yuboring</div>
+              </div>
+              <div class="notice">
+                <div class="list-title" id="selected-date-label">Hali sana tanlanmagan</div>
+                <div class="list-subtitle" id="booking-guide">1-qadam: kalendardan kunni bosing.</div>
+              </div>
+              <div class="stack" id="slot-section">
+                <div>
+                  <div class="list-title">3 mahal booking</div>
+                  <div class="list-subtitle">Kunni bosganingizdan keyin vaqt tanlash shu yerning o'zida ko'rinadi.</div>
+                </div>
+                <div class="slots-grid" id="slot-list"></div>
+              </div>
+              <div class="stack hidden" id="booking-form-panel">
+                <div class="list-title">So'rov formasi</div>
+                <div class="list-subtitle">Vaqt tanlangandan keyin forma ochiladi.</div>
+                <form class="stack" id="booking-form">
+                  <input type="hidden" name="date" id="booking-date">
+                  <input type="hidden" name="slot" id="booking-slot">
+                  <label class="field">
+                    <span>Ism familiya</span>
+                    <input class="input" type="text" name="customerName" id="booking-first-input" required>
+                  </label>
+                  <label class="field">
+                    <span>Telefon raqam</span>
+                    <input class="input" type="tel" name="customerPhone" required>
+                  </label>
+                  <label class="field">
+                    <span>Taxminiy mehmonlar soni</span>
+                    <input class="input" type="number" name="guestCount" placeholder="250">
+                  </label>
+                  <label class="field">
+                    <span>Xabar</span>
+                    <textarea class="textarea" name="customerMessage" placeholder="Video, drone yoki albom bo'yicha yozing"></textarea>
+                  </label>
+                  <button class="button" type="submit">So'rov yuborish</button>
+                </form>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2 class="section-title">O'xshash ijodkorlar</h2>
+          </div>
+          <div class="results-grid" id="similar-results"></div>
+        </section>
+
+        <section class="booking-layout">
+          <article class="detail-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Reyting va sharhlar</h2>
+                <p class="dash-copy">Mijozlar baholari va qisqa izohlar.</p>
+              </div>
+            </div>
+            <div id="review-score"></div>
+            <div class="stack" id="review-list"></div>
+          </article>
+          <article class="detail-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Sharh yozish</h2>
+                <p class="dash-copy">1-5 yulduz bilan baholab, portfolioga fikr yozing.</p>
+              </div>
+            </div>
+            <form class="stack" id="review-form">
+              <label class="field">
+                <span>Ism</span>
+                <input class="input" type="text" name="customerName" required>
+              </label>
+              <label class="field">
+                <span>Telefon</span>
+                <input class="input" type="tel" name="customerPhone" placeholder="+998 90 123 45 67">
+              </label>
+              <label class="field">
+                <span>Reyting</span>
+                <select class="select" name="rating" required>
+                  <option value="5">5 yulduz</option>
+                  <option value="4">4 yulduz</option>
+                  <option value="3">3 yulduz</option>
+                  <option value="2">2 yulduz</option>
+                  <option value="1">1 yulduz</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Sharh</span>
+                <textarea class="textarea" name="comment" placeholder="Ish sifati, edit, muloqot yoki tezlik haqida yozing" required></textarea>
+              </label>
+              <button class="button" type="submit">Sharh yuborish</button>
+            </form>
+          </article>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+      <div class="compare-bar" id="compare-bar" hidden></div>
+    </div>
+    <script src="/assets/app.js" defer></script>
+  </body>
+</html>

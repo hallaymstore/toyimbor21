@@ -1,0 +1,18 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#071715"/>
+  <circle cx="206" cy="169" r="98" fill="#5EEAD4" fill-opacity="0.18"/>
+  <circle cx="992" cy="156" r="130" fill="#67E8F9" fill-opacity="0.18"/>
+  <rect x="102" y="150" width="996" height="500" rx="32" fill="#0B2624"/>
+  <rect x="152" y="198" width="538" height="404" rx="28" fill="url(#paint0_linear_12_2)"/>
+  <rect x="724" y="198" width="324" height="182" rx="24" fill="#E8FFFD" fill-opacity="0.12"/>
+  <rect x="724" y="420" width="324" height="182" rx="24" fill="#E8FFFD" fill-opacity="0.18"/>
+  <path d="M152 510C250 418 321 359 431 359C537 359 611 417 690 506V602H152V510Z" fill="#021514" fill-opacity="0.5"/>
+  <text x="96" y="720" fill="#F7FFFE" font-size="52" font-family="Georgia, serif">Editorial Frames</text>
+  <text x="96" y="765" fill="#C3FFF8" font-size="24" font-family="Arial, sans-serif">Moda jurnali uslubidagi yumshoq va nafis kadrlar</text>
+  <defs>
+    <linearGradient id="paint0_linear_12_2" x1="421" y1="198" x2="421" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12615A"/>
+      <stop offset="1" stop-color="#0B2A28"/>
+    </linearGradient>
+  </defs>
+</svg>

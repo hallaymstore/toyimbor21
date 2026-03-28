@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyimBor | To'yxona Dashboard</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+  </head>
+  <body data-page="venue-dashboard">
+    <div class="page-shell">
+      <header id="site-header"></header>
+      <main class="dashboard-shell">
+        <section class="dash-panel dash-panel--dark">
+          <div class="dashboard-grid">
+            <div class="stack">
+              <span class="eyebrow">Venue dashboard</span>
+              <h1 class="dash-title" id="vendor-page-title">Kabinet yuklanmoqda...</h1>
+              <p class="dash-copy" id="vendor-page-copy"></p>
+              <div class="summary-grid" id="vendor-kpis"></div>
+            </div>
+            <div class="media-frame" id="vendor-hero-preview"></div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="dash-panel">
+            <div class="dash-head">
+              <div>
+                <h2 class="dash-title">Profilni to'ldirish</h2>
+                <p class="dash-copy">Asosiy rasm 1 ta, galereya uchun 5 tagacha media yuklang.</p>
+              </div>
+            </div>
+            <form class="stack" id="vendor-profile-form" enctype="multipart/form-data">
+              <div class="form-grid">
+                <label class="field"><span>To'yxona nomi</span><input class="input" type="text" name="name" required></label>
+                <label class="field"><span>Shahar</span><input class="input" type="text" name="city"></label>
+                <label class="field"><span>Tuman</span><input class="input" type="text" name="district"></label>
+                <label class="field"><span>Manzil</span><input class="input" type="text" name="address"></label>
+                <label class="field"><span>Telefon</span><input class="input" type="tel" name="phone"></label>
+                <label class="field"><span>Telegram</span><input class="input" type="text" name="telegram"></label>
+                <label class="field"><span>Instagram</span><input class="input" type="text" name="instagram"></label>
+                <label class="field"><span>Javob vaqti</span><input class="input" type="text" name="responseTime" placeholder="15 daqiqa ichida"></label>
+                <label class="field"><span>Sig'im</span><input class="input" type="number" name="capacity"></label>
+                <label class="field"><span>Minimal sig'im</span><input class="input" type="number" name="minCapacity"></label>
+                <label class="field"><span>Narx / odam</span><input class="input" type="number" name="pricePerPerson"></label>
+                <label class="field"><span>Zallar soni</span><input class="input" type="number" name="hallCount"></label>
+                <label class="field"><span>Parking joylari</span><input class="input" type="number" name="parkingSpaces"></label>
+                <label class="field"><span>Oshxona turi</span><input class="input" type="text" name="kitchen"></label>
+                <label class="field"><span>Asosiy rasm</span><input class="input" type="file" name="heroImage" accept="image/*"></label>
+                <label class="field"><span>Galereya</span><input class="input" type="file" name="gallery" accept="image/*" multiple></label>
+              </div>
+              <label class="field"><span>Qisqa tavsif</span><textarea class="textarea" name="summary"></textarea></label>
+              <label class="field"><span>Batafsil tavsif</span><textarea class="textarea" name="description"></textarea></label>
+              <label class="field"><span>Qulayliklar</span><textarea class="textarea" name="amenities" placeholder="Parking, Sahna, LED ekran"></textarea></label>
+              <label class="field"><span>Qo'shimcha feature lar</span><textarea class="textarea" name="features" placeholder="VIP xona, Live band maydoni"></textarea></label>
+              <button class="button" type="submit">Profilni saqlash</button>
+            </form>
+            <div class="gallery-strip" id="vendor-gallery-preview"></div>
+          </article>
+
+          <article class="stack">
+            <section class="dash-panel">
+              <div class="dash-head">
+                <div>
+                  <h2 class="dash-title">Calendar boshqaruvi</h2>
+                  <p class="dash-copy">Offline band va online booking larni bir oy kesimida boshqaring.</p>
+                </div>
+                <div class="inline-actions">
+                  <button class="button-ghost" type="button" id="vendor-month-prev">Oldingi</button>
+                  <strong id="vendor-calendar-month"></strong>
+                  <button class="button-ghost" type="button" id="vendor-month-next">Keyingi</button>
+                </div>
+              </div>
+              <div id="vendor-calendar"></div>
+            </section>
+
+            <section class="dash-panel">
+              <div class="dash-head">
+                <div>
+                  <h2 class="dash-title">Tanlangan kun</h2>
+                  <p class="dash-copy" id="selected-day-label">Kun tanlanmagan</p>
+                </div>
+              </div>
+              <div class="slots-grid" id="vendor-slot-manager"></div>
+              <form class="stack" id="offline-booking-form">
+                <div class="form-grid">
+                  <label class="field"><span>Sana</span><input class="input" type="date" id="offline-date" name="date"></label>
+                  <label class="field">
+                    <span>Slot</span>
+                    <select class="select" id="offline-slot" name="slot">
+                      <option value="morning">Ertalab</option>
+                      <option value="day">Kunduzgi</option>
+                      <option value="evening">Kechki</option>
+                    </select>
+                  </label>
+                </div>
+                <label class="field"><span>Izoh</span><textarea class="textarea" name="note" placeholder="Offline band sababi"></textarea></label>
+                <button class="button-light" type="submit">Offline band qo'shish</button>
+              </form>
+            </section>
+
+            <section class="dash-panel">
+              <div class="dash-head">
+                <div>
+                  <h2 class="dash-title">Parolni yangilash</h2>
+                </div>
+              </div>
+              <form class="stack" id="password-form">
+                <label class="field"><span>Amaldagi parol</span><input class="input" type="password" name="currentPassword" required></label>
+                <label class="field"><span>Yangi parol</span><input class="input" type="password" name="nextPassword" required></label>
+                <button class="button-ghost" type="submit">Parolni saqlash</button>
+              </form>
+            </section>
+          </article>
+        </section>
+
+        <section class="dash-panel">
+          <div class="dash-head">
+            <div>
+              <h2 class="dash-title">Bronlar jadvali</h2>
+              <p class="dash-copy">Pending so'rovlarni tasdiqlang yoki rad eting.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table table-compact">
+              <thead>
+                <tr>
+                  <th>Mijoz</th>
+                  <th>Sana</th>
+                  <th>Sig'im</th>
+                  <th>Status</th>
+                  <th>Summa</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="vendor-bookings-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+      <footer id="site-footer"></footer>
+    </div>
+    <script src="/assets/app.js" defer></script>
+    <script src="/assets/dashboard.js" defer></script>
+  </body>
+</html>
